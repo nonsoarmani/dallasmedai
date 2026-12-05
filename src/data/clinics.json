@@ -326,5 +326,125 @@
     "freeConsult": false,
     "featured": false,
     "verified": false
+  },
+  {
+    "slug": "texas-implant-dental-specialists-plano",
+    "name": "Texas Implant & Dental Specialists",
+    "specialty": "robotic-dental-implants",
+    "location": "plano",
+    "address": "3465 National Dr, Suite 100",
+    "city": "Plano",
+    "zip": "75025",
+    "phone": "(972) 390-9944",
+    "website": "https://www.texasipc.com",
+    "bookingUrl": "https://www.texasipc.com",
+    "description": "Texas Implant & Dental Specialists in Plano lists Yomi robot-assisted surgery among its services, alongside All-on-4 implants, bone grafting and sedation dentistry.",
+    "tech": [
+      {
+        "name": "Yomi robotic guidance",
+        "description": "Robot-assisted system by Neocis that gives the surgeon guidance during implant placement."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "smile-rehab-centers-southlake",
+    "name": "Smile Rehab Centers",
+    "specialty": "robotic-dental-implants",
+    "location": "southlake",
+    "address": "245 W State Highway 114, Suite 130",
+    "city": "Southlake",
+    "zip": "76092",
+    "phone": "(737) 747-2221",
+    "website": "https://www.smilerehabcenters.com",
+    "bookingUrl": "https://www.smilerehabcenters.com/contact-us/",
+    "description": "Smile Rehab Centers in Southlake, led by Dr. Hanife Canan Bayraktaroglu, has been reported by local media to use the Yomi dental implant robot for implant surgery.",
+    "tech": [
+      {
+        "name": "Yomi robotic guidance",
+        "description": "Robot-assisted system by Neocis that supports implant surgery before and during the procedure."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "sk2-dental-dallas",
+    "name": "SK2 Dental",
+    "specialty": "robotic-dental-implants",
+    "location": "dallas",
+    "address": "9780 Walnut St, Suite 188",
+    "city": "Dallas",
+    "zip": "75243",
+    "phone": "(469) 330-9968",
+    "website": "https://www.sk2dental.com",
+    "bookingUrl": "https://www.sk2dental.com/contact-us/",
+    "description": "SK2 Dental in Dallas uses the Yomi robotic system to help plan and place dental implants, according to the practice's own Yomi page.",
+    "tech": [
+      {
+        "name": "Yomi robotic guidance",
+        "description": "Robot-assisted system by Neocis that helps the team plan and place implants accurately and consistently."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "smiles-family-dental-frisco",
+    "name": "Smiles Family Dental (Frisco)",
+    "specialty": "robotic-dental-implants",
+    "location": "frisco",
+    "address": "3031 Preston Rd, Suite 500",
+    "city": "Frisco",
+    "zip": "75034",
+    "phone": "(972) 646-1718",
+    "website": "https://www.smilesfamilydental.com",
+    "bookingUrl": "https://www.smilesfamilydental.com/dental-services/dental-technology/yomi-robot-assisted-dental-implants/",
+    "description": "Smiles Family Dental describes itself as a Yomi Gold provider serving Frisco, Flower Mound, Irving and Arlington, and offers Yomi robot-assisted dental implants.",
+    "tech": [
+      {
+        "name": "Yomi robotic guidance",
+        "description": "Robot-assisted system by Neocis; the practice is a recognized Yomi Gold provider, a designation tied to its experience with Yomi-guided cases."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "fort-dental-fort-worth",
+    "name": "Fort Dental",
+    "specialty": "robotic-dental-implants",
+    "location": "fort-worth",
+    "address": "4000 Bryant Irvin Rd",
+    "city": "Fort Worth",
+    "zip": "76109",
+    "phone": "(817) 292-5957",
+    "website": "https://www.fortdentaltx.com",
+    "bookingUrl": "https://www.fortdentaltx.com/contact-us.html",
+    "description": "Fort Dental in Fort Worth uses the Yomi robotic surgical system for dental implant surgery, according to its precision implants page.",
+    "tech": [
+      {
+        "name": "Yomi robotic guidance",
+        "description": "Robotic surgical system by Neocis used for dental implant surgery."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
   }
 ]
