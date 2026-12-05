@@ -9,9 +9,9 @@ export const SITE = {
   name: 'DallasMedAI',
   url: 'https://dallasmedai.com',
   tagline: 'AI-enabled medical, dental, aesthetic and longevity clinics across Dallas–Fort Worth',
-  email: 'hello@dallasmedai.com',
+  email: 'partnership@hieing.com',
   // Get a free key at https://web3forms.com (enter your email, they send you the key).
-  web3formsKey: 'PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE',
+  web3formsKey: '6234889d-8fe1-4a62-b7ce-56124fdb79da',
   featuredPrice: 299,
 };
 
