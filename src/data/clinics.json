@@ -446,5 +446,77 @@
     "freeConsult": false,
     "featured": false,
     "verified": false
+  },
+  {
+    "slug": "formula-wellness-robotic-hair-dallas",
+    "name": "Formula Wellness: Robotic Hair Restoration (Dallas)",
+    "specialty": "robotic-hair-restoration",
+    "location": "dallas",
+    "address": "3600 McKinney Ave, Suite 100",
+    "city": "Dallas",
+    "zip": "75204",
+    "phone": "(469) 639-1214",
+    "website": "https://formulawellness.com",
+    "bookingUrl": "https://formulawellness.com/dallas-tx/hair-restoration/robotic-hair-transplant/",
+    "description": "Formula Wellness's West Village location in Dallas offers hair transplants with the ARTAS iX robot, according to the clinic's Dallas hair restoration page.",
+    "tech": [
+      {
+        "name": "ARTAS iX robotic system",
+        "description": "Robotic hair transplant system that the clinic describes as combining robotics and artificial intelligence."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "stuart-lipton-md-lewisville",
+    "name": "Stuart Lipton, MD",
+    "specialty": "robotic-hair-restoration",
+    "location": "lewisville",
+    "address": "591 W Main St",
+    "city": "Lewisville",
+    "zip": "75057",
+    "phone": "(972) 420-0023",
+    "website": "https://drlipton.com",
+    "bookingUrl": "https://drlipton.com/services/artas-hair-restoration/",
+    "description": "Dr. Stuart Lipton's practice in Lewisville offers hair restoration with the ARTAS iX system and says it serves patients from Lewisville and across the Dallas area.",
+    "tech": [
+      {
+        "name": "ARTAS iX robotic system",
+        "description": "Robotic hair transplantation system that the practice describes as using AI and robotic technology."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "paragon-plastic-surgery-robotic-hair-southlake",
+    "name": "Paragon Plastic Surgery & Medspa (Dr. Mark Bishara)",
+    "specialty": "robotic-hair-restoration",
+    "location": "southlake",
+    "address": "1130 N Carroll Ave, Suite 100",
+    "city": "Southlake",
+    "zip": "76092",
+    "phone": "(817) 473-2120",
+    "website": "https://markbisharamd.com",
+    "bookingUrl": "https://markbisharamd.com/hair-transplant-with-artas-robotics/",
+    "description": "Dr. Mark Bishara's practice offers ARTAS robotic hair transplantation at its Southlake and Mansfield offices. The practice says consultations are paid appointments.",
+    "tech": [
+      {
+        "name": "ARTAS robotic system",
+        "description": "Robotic system used to assist with hair transplantation; the practice says to ask which parts of the procedure involve robotic assistance."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
   }
 ]

@@ -58,5 +58,11 @@
     "name": "Coppell",
     "label": "Coppell, TX",
     "intro": "Coppell is a suburb northwest of Dallas near DFW Airport, along the SH 121 corridor, with several specialty dental and surgical practices."
+  },
+  {
+    "slug": "lewisville",
+    "name": "Lewisville",
+    "label": "Lewisville, TX",
+    "intro": "Lewisville is a Denton County city northwest of Dallas, along the I-35E corridor, home to a mix of medical and surgical practices serving the northern suburbs."
   }
 ]
