@@ -9,9 +9,9 @@ export const SITE = {
   name: 'DallasMedAI',
   url: 'https://dallasmedai.com',
   tagline: 'AI-enabled medical, dental, aesthetic and longevity clinics across Dallas–Fort Worth',
-  email: 'partnership@hieing.com',
+  email: 'hello@dallasmedai.com',
   // Get a free key at https://web3forms.com (enter your email, they send you the key).
-  web3formsKey: '6234889d-8fe1-4a62-b7ce-56124fdb79da',
+  web3formsKey: 'PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE',
   featuredPrice: 299,
 };
 
@@ -130,6 +130,10 @@ export function techOptions() {
 
 export const phoneHref = (phone: string) => `tel:+1${phone.replace(/\D/g, '')}`;
 
+/** Street address line; copes with clinics that have no public street address */
+export const addressLine = (c: Clinic) =>
+  c.address ? `${c.address}, ${c.city}, TX ${c.zip}`.replace(/ TX $/, ' TX') : `${c.city}, TX`;
+
 export const plural = (n: number, one: string, many: string) => (n === 1 ? one : many);
 
 /** Rel attribute for outbound clinic links: paid partners = sponsored, free listings = nofollow */
@@ -141,7 +145,7 @@ export function clinicFaqs(c: Clinic): FAQ[] {
   const techNames = c.tech.map((t) => t.name);
   const financing = c.financing.length
     ? `${c.name} lists these payment options: ${c.financing.join(', ')}. HSA/FSA eligibility depends on the procedure and your plan, so confirm with the clinic before booking.`
-    : `${c.name} has not listed financing options. Call ${c.phone} to ask about payment plans.`;
+    : `${c.name} has not listed financing options. Contact the clinic to ask about payment plans.`;
   return [
     {
       q: `How much does ${spec.name.toLowerCase()} cost at ${c.name}?`,
@@ -154,8 +158,8 @@ export function clinicFaqs(c: Clinic): FAQ[] {
     {
       q: `Does ${c.name} offer a free consultation?`,
       a: c.freeConsult
-        ? `Yes. ${c.name} lists a free consultation. You can request one with the Book Consultation button or by calling ${c.phone}.`
-        : `A free consultation is not listed for ${c.name}. Call ${c.phone} to ask about consultation fees and what they include.`,
+        ? `Yes. ${c.name} lists a free consultation. You can request one with the Book Consultation button or by contacting the clinic.`
+        : `A free consultation is not listed for ${c.name}. Contact the clinic to ask about consultation fees and what they include.`,
     },
     {
       q: `What technology does ${c.name} use?`,
@@ -163,7 +167,7 @@ export function clinicFaqs(c: Clinic): FAQ[] {
     },
     {
       q: `Where is ${c.name} located?`,
-      a: `${c.name} is at ${c.address}, ${c.city}, TX ${c.zip}.`,
+      a: `${c.name} is located in ${addressLine(c)}.`,
     },
   ];
 }

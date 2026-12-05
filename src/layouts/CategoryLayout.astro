@@ -48,7 +48,7 @@ const schema = [
 const hasFeatured = clinics.some((c) => c.featured);
 ---
 
-<BaseLayout title={title} description={description} path={path} schema={schema}>
+<BaseLayout title={title} description={description} path={path} schema={schema} noindex={clinics.length === 0}>
   <section class="border-b border-slate-200 bg-gradient-to-b from-slate-50 to-white">
     <div class="mx-auto max-w-6xl px-4 pb-12 pt-8 sm:px-6">
       <Breadcrumbs crumbs={crumbs.map((c) => ({ name: c.name, href: c.href }))} />

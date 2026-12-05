@@ -1,274 +1,330 @@
 [
   {
-    "slug": "lumina-ai-aesthetics-frisco",
-    "name": "Lumina AI Aesthetics",
-    "specialty": "ai-med-spas",
-    "location": "frisco",
-    "address": "5800 Warren Pkwy, Suite 210",
-    "city": "Frisco",
-    "zip": "75034",
-    "phone": "(214) 555-0101",
-    "website": "https://example.com/lumina-ai-aesthetics",
-    "bookingUrl": "https://example.com/lumina-ai-aesthetics/book",
-    "description": "Lumina builds every treatment plan from a baseline AI skin analysis and re-scans at each visit to track progress. Services include radiofrequency microneedling, laser resurfacing and medical-grade facials.",
-    "tech": [
-      { "name": "VISIA Skin Analysis", "description": "Multi-spectral imaging that scores wrinkles, pores, pigmentation and UV damage." },
-      { "name": "3D facial imaging", "description": "Volume and contour mapping used to plan and compare treatments." },
-      { "name": "Radiofrequency microneedling", "description": "Energy-based device for skin tightening and texture." }
-    ],
-    "priceFrom": "AI skin analysis from $99; treatments from $350 per session",
-    "financing": ["CareCredit", "Cherry", "HSA/FSA"],
-    "freeConsult": true,
-    "featured": true,
-    "verified": true
-  },
-  {
-    "slug": "skyline-skin-intelligence-uptown",
-    "name": "Skyline Skin Intelligence",
-    "specialty": "ai-med-spas",
-    "location": "uptown-dallas",
-    "address": "2900 McKinney Ave, Suite 105",
-    "city": "Dallas",
-    "zip": "75204",
-    "phone": "(214) 555-0102",
-    "website": "https://example.com/skyline-skin-intelligence",
-    "bookingUrl": "https://example.com/skyline-skin-intelligence/book",
-    "description": "A boutique Uptown practice combining AI skin mapping with physician-supervised injectables and laser treatments. Patients receive a digital report to take home.",
-    "tech": [
-      { "name": "VISIA Skin Analysis", "description": "Standardized skin imaging for baseline and follow-up comparison." },
-      { "name": "Fractional laser", "description": "Resurfacing laser for texture, scarring and sun damage." },
-      { "name": "AI treatment planning software", "description": "Software that turns imaging data into a suggested session plan reviewed by a clinician." }
-    ],
-    "priceFrom": "Skin analysis from $75; laser sessions from $450",
-    "financing": ["CareCredit", "HSA/FSA"],
-    "freeConsult": true,
-    "featured": true,
-    "verified": true
-  },
-  {
-    "slug": "trinity-glow-med-spa-southlake",
-    "name": "Trinity Glow Med Spa",
-    "specialty": "ai-med-spas",
-    "location": "southlake",
-    "address": "1400 Main St, Suite 320",
-    "city": "Southlake",
-    "zip": "76092",
-    "phone": "(817) 555-0103",
-    "website": "https://example.com/trinity-glow-med-spa",
-    "bookingUrl": "https://example.com/trinity-glow-med-spa/book",
-    "description": "Trinity Glow offers data-guided facials, microneedling and skin rejuvenation near Southlake Town Square. Each plan starts with digital skin imaging.",
-    "tech": [
-      { "name": "Canfield facial imaging", "description": "Clinical-style skin photography used to track changes over time." },
-      { "name": "Radiofrequency microneedling", "description": "Used for skin tightening and texture improvement." }
-    ],
-    "priceFrom": "Consultation free; microneedling from $300 per session",
-    "financing": ["Cherry"],
-    "freeConsult": true,
-    "featured": false,
-    "verified": true
-  },
-  {
-    "slug": "prairie-digital-dental-plano",
-    "name": "Prairie Digital Dental",
-    "specialty": "robotic-dental-implants",
-    "location": "plano",
-    "address": "7100 Preston Rd, Suite 400",
-    "city": "Plano",
-    "zip": "75024",
-    "phone": "(972) 555-0104",
-    "website": "https://example.com/prairie-digital-dental",
-    "bookingUrl": "https://example.com/prairie-digital-dental/book",
-    "description": "Prairie Digital Dental plans implant cases entirely on screen with a 3D CBCT scan and places implants with robotic-assisted guidance. Same-day consultations include a digital scan and treatment plan.",
-    "tech": [
-      { "name": "Yomi robotic guidance", "description": "Robotic-assisted system that guides implant placement along the digital plan." },
-      { "name": "CBCT 3D scanner", "description": "3D imaging of bone and nerve position for implant planning." },
-      { "name": "iTero 5D intraoral scanner", "description": "Digital scanner that replaces traditional impression trays." }
-    ],
-    "priceFrom": "Single implant with crown from $4,200",
-    "financing": ["CareCredit", "Cherry", "HSA/FSA"],
-    "freeConsult": true,
-    "featured": true,
-    "verified": true
-  },
-  {
-    "slug": "legacy-3d-implant-center-plano",
-    "name": "Legacy 3D Implant Center",
-    "specialty": "robotic-dental-implants",
-    "location": "plano",
-    "address": "5700 Legacy Dr, Suite 120",
-    "city": "Plano",
-    "zip": "75024",
-    "phone": "(972) 555-0105",
-    "website": "https://example.com/legacy-3d-implant-center",
-    "bookingUrl": "https://example.com/legacy-3d-implant-center/book",
-    "description": "A specialist implant practice offering 3D-guided implant surgery and full-arch restoration. Surgical guides are designed in-house from CBCT data.",
-    "tech": [
-      { "name": "CBCT 3D scanner", "description": "Cone-beam CT used for every implant plan." },
-      { "name": "TRIOS intraoral scanner", "description": "Digital scanning for guides, crowns and bridges." },
-      { "name": "3D-printed surgical guides", "description": "Guides that help position the implant as planned." }
-    ],
-    "priceFrom": "Single implant from $3,800; full-arch from $19,000",
-    "financing": ["CareCredit", "HSA/FSA"],
-    "freeConsult": false,
-    "featured": false,
-    "verified": true
-  },
-  {
-    "slug": "lone-star-guided-implants-mckinney",
-    "name": "Lone Star Guided Implants",
-    "specialty": "robotic-dental-implants",
-    "location": "mckinney",
-    "address": "8600 Collin McKinney Pkwy, Suite 150",
-    "city": "McKinney",
-    "zip": "75070",
-    "phone": "(972) 555-0106",
-    "website": "https://example.com/lone-star-guided-implants",
-    "bookingUrl": "https://example.com/lone-star-guided-implants/book",
-    "description": "Family-friendly implant dentistry with digital planning, guided surgery and sedation options. Treatment plans include a clear itemized quote.",
-    "tech": [
-      { "name": "CBCT 3D scanner", "description": "3D imaging for implant and bone assessment." },
-      { "name": "Digital implant planning software", "description": "Plans implant position before surgery." }
-    ],
-    "priceFrom": "Single implant with crown from $3,600",
-    "financing": ["CareCredit", "Cherry"],
-    "freeConsult": true,
-    "featured": false,
-    "verified": true
-  },
-  {
-    "slug": "fort-worth-precision-dental",
-    "name": "Fort Worth Precision Dental",
-    "specialty": "robotic-dental-implants",
-    "location": "fort-worth",
-    "address": "3000 W 7th St, Suite 210",
-    "city": "Fort Worth",
-    "zip": "76107",
-    "phone": "(817) 555-0107",
-    "website": "https://example.com/fort-worth-precision-dental",
-    "bookingUrl": "https://example.com/fort-worth-precision-dental/book",
-    "description": "A Fort Worth practice using digital workflows from scan to final crown. Robotic-assisted implant surgery is available for selected cases.",
-    "tech": [
-      { "name": "Yomi robotic guidance", "description": "Robotic-assisted implant placement for selected cases." },
-      { "name": "iTero 5D intraoral scanner", "description": "Digital impressions and visual treatment previews." },
-      { "name": "CBCT 3D scanner", "description": "Used for implant planning." }
-    ],
-    "priceFrom": "Single implant with crown from $4,000",
-    "financing": ["CareCredit", "HSA/FSA"],
-    "freeConsult": true,
-    "featured": false,
-    "verified": true
-  },
-  {
-    "slug": "meridian-longevity-imaging-dallas",
-    "name": "Meridian Longevity & Imaging",
-    "specialty": "longevity-full-body-mri",
+    "slug": "north-texas-plastic-surgery-robotic-hair-dallas",
+    "name": "North Texas Plastic Surgery: Robotic Hair Restoration",
+    "specialty": "robotic-hair-restoration",
     "location": "dallas",
-    "address": "8350 N Central Expy, Suite 1100",
+    "address": "8201 Preston Road, Suite 160",
     "city": "Dallas",
-    "zip": "75206",
-    "phone": "(214) 555-0108",
-    "website": "https://example.com/meridian-longevity-imaging",
-    "bookingUrl": "https://example.com/meridian-longevity-imaging/book",
-    "description": "Meridian offers physician-led preventative programs that combine AI-assisted whole-body MRI, biomarker testing and a one-on-one results visit. Every scan is read by a board-certified radiologist.",
+    "zip": "75225",
+    "phone": "(972) 636-4902",
+    "website": "https://www.northtexasplasticsurgery.com",
+    "bookingUrl": "https://www.northtexasplasticsurgery.com/dallas-medspa/artas-ix-robotic-hair-restoration/hair-loss",
+    "description": "North Texas Plastic Surgery offers robotic hair restoration with the ARTAS iX system at its Dallas location, with consultations led by board-certified or board-eligible plastic surgeons. The practice also has offices in Plano, Frisco, McKinney, Southlake and Fort Worth.",
     "tech": [
-      { "name": "AI-assisted whole-body MRI", "description": "3T MRI with software that assists the radiologist's review." },
-      { "name": "Board-certified radiologist review", "description": "Every scan is interpreted by a radiologist, not by software alone." },
-      { "name": "Advanced biomarker panel", "description": "Blood testing paired with imaging for a broader risk picture." }
+      {
+        "name": "ARTAS iX robotic system",
+        "description": "Robotic follicular unit extraction (FUE) system that the practice describes as FDA-cleared and AI-guided."
+      }
     ],
-    "priceFrom": "Whole-body MRI programs from $1,950",
-    "financing": ["Cherry", "HSA/FSA"],
-    "freeConsult": true,
-    "featured": true,
-    "verified": true
-  },
-  {
-    "slug": "cedar-springs-preventive-health-uptown",
-    "name": "Cedar Springs Preventive Health",
-    "specialty": "longevity-full-body-mri",
-    "location": "uptown-dallas",
-    "address": "3131 Turtle Creek Blvd, Suite 600",
-    "city": "Dallas",
-    "zip": "75219",
-    "phone": "(214) 555-0109",
-    "website": "https://example.com/cedar-springs-preventive-health",
-    "bookingUrl": "https://example.com/cedar-springs-preventive-health/book",
-    "description": "A concierge-style preventative health clinic offering imaging, lab work and longevity planning in Uptown. Results are explained in a physician consultation.",
-    "tech": [
-      { "name": "3T MRI scanner", "description": "High-field MRI used for preventative imaging." },
-      { "name": "AI-assisted image analysis", "description": "Software that highlights areas for radiologist review." }
-    ],
-    "priceFrom": "Preventative MRI from $1,500",
-    "financing": ["CareCredit", "HSA/FSA"],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
     "freeConsult": false,
     "featured": false,
-    "verified": true
+    "verified": false
   },
   {
-    "slug": "las-colinas-whole-body-imaging-irving",
-    "name": "Las Colinas Whole-Body Imaging",
+    "slug": "north-texas-plastic-surgery-med-spa-visia-dallas",
+    "name": "North Texas Plastic Surgery Med Spa",
+    "specialty": "ai-med-spas",
+    "location": "dallas",
+    "address": "8201 Preston Road, Suite 160",
+    "city": "Dallas",
+    "zip": "75225",
+    "phone": "(972) 636-4902",
+    "website": "https://www.northtexasplasticsurgery.com",
+    "bookingUrl": "https://www.northtexasplasticsurgery.com/med-spa/visia-complexion-analysis-system",
+    "description": "The NTPS Med Spa offers VISIA complexion analysis, which photographs the skin under several light spectra to assess wrinkles, pigmentation, sun damage, texture and pores and to help plan treatment. The practice lists the analysis as complimentary.",
+    "tech": [
+      {
+        "name": "VISIA Complexion Analysis",
+        "description": "Multi-spectrum skin imaging with RBX technology that helps distinguish discoloration such as redness from brown spots."
+      }
+    ],
+    "priceFrom": "VISIA analysis listed as complimentary",
+    "financing": [],
+    "freeConsult": true,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "dallas-mens-health-robotic-hair-dallas",
+    "name": "Dallas Men's Health",
+    "specialty": "robotic-hair-restoration",
+    "location": "dallas",
+    "address": "",
+    "city": "Dallas",
+    "zip": "",
+    "phone": "(214) 380-2678",
+    "website": "https://www.dallasmenshealth.com",
+    "bookingUrl": "https://www.dallasmenshealth.com",
+    "description": "Dallas Men's Health has announced AI-integrated robotic hair restoration using the ARTAS iXi system, alongside its men's health services. Contact the clinic for location details and consultation information.",
+    "tech": [
+      {
+        "name": "ARTAS iXi robotic system",
+        "description": "AI-integrated robotic hair restoration system, as described in the clinic's announcement."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "archpoint-implant-dentistry-dallas",
+    "name": "ArchPoint Implant Dentistry (Dallas)",
+    "specialty": "robotic-dental-implants",
+    "location": "dallas",
+    "address": "8070 Park Lane, Suite 100",
+    "city": "Dallas",
+    "zip": "",
+    "phone": "",
+    "website": "https://www.archpointid.com",
+    "bookingUrl": "https://www.archpointid.com",
+    "description": "ArchPoint's oral and maxillofacial surgeons Dr. Reed Gibbins and Dr. Tom Draper have been reported by Dallas Innovates to use the Yomi robotic system for dental implant surgery. ArchPoint also has an office in Southlake.",
+    "tech": [
+      {
+        "name": "Yomi robotic guidance",
+        "description": "FDA-cleared robotic-assisted system by Neocis that guides the surgeon during implant placement."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "prenuvo-irving",
+    "name": "Prenuvo (Irving)",
     "specialty": "longevity-full-body-mri",
     "location": "irving",
-    "address": "5215 N O'Connor Blvd, Suite 900",
+    "address": "6121 N State Highway 161, Suite 205",
     "city": "Irving",
-    "zip": "75039",
-    "phone": "(972) 555-0110",
-    "website": "https://example.com/las-colinas-whole-body-imaging",
-    "bookingUrl": "https://example.com/las-colinas-whole-body-imaging/book",
-    "description": "Convenient preventative imaging in the Las Colinas business district, with scan packages that can include cardiac and body imaging. Reports are shared with your primary care physician on request.",
+    "zip": "75038",
+    "phone": "",
+    "website": "https://www.prenuvo.com",
+    "bookingUrl": "https://instalab.com/locations/tx/irving/prenuvo-dallas",
+    "description": "Prenuvo's Dallas-area location in Irving offers a self-pay whole-body screening MRI covering head to ankles, including the brain and spine, with a radiologist report. Booking is available through Instalab.",
     "tech": [
-      { "name": "3T MRI scanner", "description": "Used for body and cardiac imaging protocols." },
-      { "name": "AI-assisted image analysis", "description": "Assists radiologist review of large scan sets." },
-      { "name": "Board-certified radiologist review", "description": "All reports are signed by a radiologist." }
+      {
+        "name": "Whole-body screening MRI",
+        "description": "Head-to-ankle MRI scan with a radiologist report and physician-reviewed results."
+      }
     ],
-    "priceFrom": "Whole-body MRI from $1,800",
-    "financing": ["Cherry", "HSA/FSA"],
-    "freeConsult": true,
-    "featured": false,
-    "verified": true
-  },
-  {
-    "slug": "stonebriar-hair-restoration-institute-frisco",
-    "name": "Stonebriar Hair Restoration Institute",
-    "specialty": "robotic-hair-restoration",
-    "location": "frisco",
-    "address": "2601 Preston Rd, Suite 310",
-    "city": "Frisco",
-    "zip": "75034",
-    "phone": "(214) 555-0111",
-    "website": "https://example.com/stonebriar-hair-restoration",
-    "bookingUrl": "https://example.com/stonebriar-hair-restoration/book",
-    "description": "A physician-led hair restoration practice using robotic FUE assistance and digital scalp analysis. Hairline design is done by the physician for every patient.",
-    "tech": [
-      { "name": "ARTAS robotic system", "description": "Image-guided robotic assistance for follicular unit harvesting." },
-      { "name": "Digital scalp analysis", "description": "Measures hair density and tracks progress." },
-      { "name": "Physician-designed hairline planning", "description": "Hairline designed and approved by the physician." }
-    ],
-    "priceFrom": "Robotic FUE from $6,000",
-    "financing": ["CareCredit", "Cherry", "HSA/FSA"],
-    "freeConsult": true,
-    "featured": true,
-    "verified": true
-  },
-  {
-    "slug": "bluebonnet-hair-clinic-dallas",
-    "name": "Bluebonnet Hair Clinic",
-    "specialty": "robotic-hair-restoration",
-    "location": "dallas",
-    "address": "4514 Travis St, Suite 200",
-    "city": "Dallas",
-    "zip": "75205",
-    "phone": "(214) 555-0112",
-    "website": "https://example.com/bluebonnet-hair-clinic",
-    "bookingUrl": "https://example.com/bluebonnet-hair-clinic/book",
-    "description": "A Dallas hair clinic offering robotic-assisted FUE alongside medical treatment options for earlier-stage hair loss. New patients receive a scalp analysis and a written plan.",
-    "tech": [
-      { "name": "ARTAS robotic system", "description": "Robotic assistance for FUE harvesting." },
-      { "name": "Digital scalp analysis", "description": "Imaging used to assess density and plan treatment." }
-    ],
-    "priceFrom": "Robotic FUE from $5,500",
-    "financing": ["CareCredit"],
+    "priceFrom": "Whole-body scan listed at $2,299 (Instalab adds a $99 concierge fee)",
+    "financing": [],
     "freeConsult": false,
     "featured": false,
-    "verified": true
+    "verified": false
+  },
+  {
+    "slug": "dragonfly-scan-plano",
+    "name": "Dragonfly Scan (Plano)",
+    "specialty": "longevity-full-body-mri",
+    "location": "plano",
+    "address": "5655 W. Spring Creek Parkway, Suite 100",
+    "city": "Plano",
+    "zip": "",
+    "phone": "",
+    "website": "https://www.dragonflyscan.com",
+    "bookingUrl": "https://www.dragonflyscan.com",
+    "description": "Dragonfly Scan opened in Plano in November 2025 and offers a non-invasive, radiation-free whole-body MRI. Scans are interpreted by a radiologist team and followed by a guided clinical consultation.",
+    "tech": [
+      {
+        "name": "Whole-body MRI",
+        "description": "Radiation-free, injection-free full-body MRI taking under about 45 minutes, per press coverage."
+      },
+      {
+        "name": "Radiologist-reviewed results",
+        "description": "Scans are overseen by a radiologist team, with a follow-up clinical consultation."
+      }
+    ],
+    "priceFrom": "Comprehensive whole-body scan listed at $2,500, including follow-up consultation",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "fountain-life-the-colony",
+    "name": "Fountain Life (The Colony)",
+    "specialty": "longevity-full-body-mri",
+    "location": "the-colony",
+    "address": "5762 Grandscape Boulevard, Suite 115",
+    "city": "The Colony",
+    "zip": "",
+    "phone": "(469) 647-9344",
+    "website": "https://www.fountainlife.com",
+    "bookingUrl": "https://www.fountainlife.com",
+    "description": "Fountain Life's North Texas center at Grandscape is a 14,000-square-foot preventative health and diagnostic facility. It has been reported to offer executive blood panels, full-body and brain MRI, CCTA heart scanning, and AI-assisted data analysis.",
+    "tech": [
+      {
+        "name": "Full-body and brain MRI",
+        "description": "Whole-body and brain imaging offered as part of its preventative programs."
+      },
+      {
+        "name": "CCTA heart scanning",
+        "description": "Coronary CT angiography for heart imaging."
+      },
+      {
+        "name": "AI-assisted data analysis",
+        "description": "The company says AI is used to collect and assess health data to help identify disease early."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "north-texas-plastic-surgery-robotic-hair-fort-worth",
+    "name": "North Texas Plastic Surgery: Robotic Hair Restoration (Fort Worth)",
+    "specialty": "robotic-hair-restoration",
+    "location": "fort-worth",
+    "address": "5668 Edwards Ranch Road, Suite 300",
+    "city": "Fort Worth",
+    "zip": "76109",
+    "phone": "(817) 934-5749",
+    "website": "https://www.northtexasplasticsurgery.com",
+    "bookingUrl": "https://www.northtexasplasticsurgery.com/es/fort-worth-plastic-surgery/med-spa/artas-ix-robotic-hair-restoration/",
+    "description": "North Texas Plastic Surgery's Fort Worth office promotes robotic hair restoration with the ARTAS iX system, a follicular unit extraction (FUE) method that removes follicles individually instead of using a strip.",
+    "tech": [
+      {
+        "name": "ARTAS iX robotic system",
+        "description": "Robotic FUE hair restoration system promoted by the practice."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "north-texas-plastic-surgery-robotic-hair-southlake",
+    "name": "North Texas Plastic Surgery: Robotic Hair Restoration (Southlake)",
+    "specialty": "robotic-hair-restoration",
+    "location": "southlake",
+    "address": "415 E Southlake Blvd, Suite 101",
+    "city": "Southlake",
+    "zip": "76092",
+    "phone": "(817) 383-1248",
+    "website": "https://www.northtexasplasticsurgery.com",
+    "bookingUrl": "https://www.northtexasplasticsurgery.com/?p=42392",
+    "description": "North Texas Plastic Surgery's Southlake office is the location listed on the practice's ARTAS iX robotic hair restoration page. The procedure uses follicular unit extraction (FUE) with no linear scar.",
+    "tech": [
+      {
+        "name": "ARTAS iX robotic system",
+        "description": "Robotic FUE hair restoration system promoted by the practice."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "aesthetic-specialists-southlake",
+    "name": "Aesthetic Specialists",
+    "specialty": "ai-med-spas",
+    "location": "southlake",
+    "address": "245 West State Highway 114, Suite 100",
+    "city": "Southlake",
+    "zip": "76092",
+    "phone": "(817) 912-1200",
+    "website": "https://www.stayageless.com",
+    "bookingUrl": "https://www.stayageless.com",
+    "description": "Aesthetic Specialists in Southlake uses VISIA skin analysis at the first consultation and to monitor progress, giving a view of skin concerns that can't be seen with the naked eye. Details are from a 2022 feature, so confirm services with the clinic.",
+    "tech": [
+      {
+        "name": "VISIA skin analysis",
+        "description": "Multi-spectrum skin imaging used at the first consultation and to track progress."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "dallas-plastic-surgery-institute-jola-aesthetics-dallas",
+    "name": "Dallas Plastic Surgery Institute & JOLA Aesthetics",
+    "specialty": "ai-med-spas",
+    "location": "dallas",
+    "address": "9201 N. Central Expressway, Suite 350",
+    "city": "Dallas",
+    "zip": "75231",
+    "phone": "(214) 515-0002",
+    "website": "https://drjohnburns.com",
+    "bookingUrl": "https://drjohnburns.com/pages/universkin-in-dallas-texas",
+    "description": "Dr. John Burns' Dallas Plastic Surgery Institute and its medical spa, JOLA Aesthetics, offer Universkin customized skincare guided by AI facial imaging, with the formula adjusted at each visit, typically every 6 to 8 weeks.",
+    "tech": [
+      {
+        "name": "AlmaIQ AI skin imaging",
+        "description": "High-resolution facial imaging with AI assessment of texture, pigmentation, pores, wrinkles, hydration and redness."
+      },
+      {
+        "name": "Universkin custom compounding",
+        "description": "Skincare serum compounded on-site from up to three of 19 actives, based on the analysis."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "glo30-uptown-dallas",
+    "name": "GLO30 Skincare Studio (Uptown Dallas)",
+    "specialty": "ai-med-spas",
+    "location": "uptown-dallas",
+    "address": "",
+    "city": "Dallas",
+    "zip": "",
+    "phone": "",
+    "website": "",
+    "bookingUrl": "",
+    "description": "GLO30 is a skincare studio on Howell Street in Uptown Dallas offering the SmartGLO facial, which uses GLOria, an AI skin-analysis tool that checks dullness, wrinkles, pores, redness and spots.",
+    "tech": [
+      {
+        "name": "GLOria AI skin analysis",
+        "description": "AI tool that analyzes light reflection to detect dullness, wrinkles, pores, redness and spots."
+      }
+    ],
+    "priceFrom": "SmartGLO Facial listed at $99 for members and $199 for non-members",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
+  },
+  {
+    "slug": "steele-oral-surgery-coppell",
+    "name": "Steele Oral Surgery",
+    "specialty": "robotic-dental-implants",
+    "location": "coppell",
+    "address": "225 TX-121, Suite 150",
+    "city": "Coppell",
+    "zip": "75019",
+    "phone": "(972) 315-3355",
+    "website": "",
+    "bookingUrl": "",
+    "description": "Steele Oral Surgery in Coppell lists robotically guided dental implant placement, All-on-4 implant dentures, wisdom tooth extractions and sedation dentistry. Dr. J. Darrell Steele was reported by Dallas Innovates to use the Yomi robotic system.",
+    "tech": [
+      {
+        "name": "Yomi robotic guidance",
+        "description": "Robotic-assisted system by Neocis that guides the surgeon during implant placement."
+      }
+    ],
+    "priceFrom": "Contact clinic for pricing",
+    "financing": [],
+    "freeConsult": false,
+    "featured": false,
+    "verified": false
   }
 ]

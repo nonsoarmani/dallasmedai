@@ -46,5 +46,17 @@
     "name": "Uptown Dallas",
     "label": "Uptown Dallas, TX",
     "intro": "Uptown is a walkable neighborhood just north of Downtown Dallas, around McKinney Avenue and Turtle Creek, with a concentration of boutique aesthetic and wellness clinics."
+  },
+  {
+    "slug": "the-colony",
+    "name": "The Colony",
+    "label": "The Colony, TX",
+    "intro": "The Colony is a Denton County city north of Dallas, home to the Grandscape mixed-use development, which now includes preventative health and diagnostic services."
+  },
+  {
+    "slug": "coppell",
+    "name": "Coppell",
+    "label": "Coppell, TX",
+    "intro": "Coppell is a suburb northwest of Dallas near DFW Airport, along the SH 121 corridor, with several specialty dental and surgical practices."
   }
 ]

@@ -52,19 +52,19 @@ export function clinicSchema(c: Clinic) {
     name: c.name,
     description: c.description,
     url: abs(`/clinic/${c.slug}`),
-    sameAs: [c.website],
-    telephone: c.phone,
+    ...(c.website ? { sameAs: [c.website] } : {}),
+    ...(c.phone ? { telephone: c.phone } : {}),
     address: {
       '@type': 'PostalAddress',
-      streetAddress: c.address,
+      ...(c.address ? { streetAddress: c.address } : {}),
       addressLocality: c.city,
       addressRegion: 'TX',
-      postalCode: c.zip,
+      ...(c.zip ? { postalCode: c.zip } : {}),
       addressCountry: 'US',
     },
     areaServed: { '@type': 'City', name: loc.label },
     knowsAbout: [spec.name, ...c.tech.map((t) => t.name)],
-    paymentAccepted: c.financing.join(', '),
+    ...(c.financing.length ? { paymentAccepted: c.financing.join(', ') } : {}),
   };
 }
 

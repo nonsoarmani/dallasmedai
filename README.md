@@ -165,7 +165,7 @@ It adds new clinics, updates existing ones with the same slug, and refuses (chan
 
 ## Important notes before you launch
 
-1. **The 12 sample clinics are fictional**, with example.com links and 555 phone numbers. Replace them with real clinics before launch. Never show invented clinics, prices or "verified" badges to the public. For YMYL health content that harms trust and can be a legal problem.
+1. **The clinics now in `clinics.json` are real businesses** found from published sources (news articles and the clinics' own pages). They were not contacted, so every one is set to `"verified": false` and `"featured": false`. Leave those as they are until a clinic confirms its equipment and you've checked licenses. Empty fields (`"phone": ""`, `"address": ""`) are fine; the site hides what is blank.
 2. **Verify before you badge.** Only mark `verified: true` for clinics whose technology and Texas licenses you've checked.
 3. **Prices and medical claims** in `specialties.json` are general ranges. Review them and adjust to what you find in your market, and consider having a licensed professional review the copy.
 4. **Paid placement disclosure** is built in (labels + footer + /about). Keep it that way.

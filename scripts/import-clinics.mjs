@@ -88,7 +88,7 @@ rows.forEach((r, idx) => {
     errors.push(`Row ${line} (${rec.name}): specialty "${rec.specialty}" is not valid. Use one of: ${[...specSlugs].join(', ')}`);
   if (!locSlugs.has(rec.location))
     errors.push(`Row ${line} (${rec.name}): location "${rec.location}" is not valid. Use one of: ${[...locSlugs].join(', ')}`);
-  for (const req of ['address', 'city', 'zip', 'phone', 'website', 'description'])
+  for (const req of ['city', 'website', 'description'])
     if (!rec[req]) errors.push(`Row ${line} (${rec.name}): "${req}" is empty.`);
 
   const tech = list(rec.tech).map((t) => {

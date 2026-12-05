@@ -72,12 +72,16 @@ const shownTech = clinic.tech.slice(0, 3);
     >
       View profile
     </a>
-    <a
-      href={phoneHref(clinic.phone)}
-      class="rounded-lg border border-slate-300 px-4 py-2.5 text-sm font-semibold text-navy-900 transition hover:bg-slate-50"
-      aria-label={`Call ${clinic.name}`}
-    >
-      Call
-    </a>
+    {
+      clinic.phone && (
+        <a
+          href={phoneHref(clinic.phone)}
+          class="rounded-lg border border-slate-300 px-4 py-2.5 text-sm font-semibold text-navy-900 transition hover:bg-slate-50"
+          aria-label={`Call ${clinic.name}`}
+        >
+          Call
+        </a>
+      )
+    }
   </div>
 </article>
