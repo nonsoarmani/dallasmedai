@@ -1,0 +1,2 @@
+slug,name,specialty,location,address,city,zip,phone,website,bookingUrl,description,tech,priceFrom,financing,freeConsult,featured,verified
+example-clinic-name-plano,Example Clinic Name,robotic-dental-implants,plano,123 Example St Suite 100,Plano,75024,(972) 555-0199,https://example.com,https://example.com/book,"Two sentences describing the clinic and what makes its technology different.","CBCT 3D scanner::3D imaging for implant planning;iTero 5D scanner::Digital impressions",Single implant from $4000,CareCredit;Cherry;HSA/FSA,yes,no,yes

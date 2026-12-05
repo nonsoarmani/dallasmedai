@@ -1,0 +1,69 @@
+---
+import CategoryLayout from '../../layouts/CategoryLayout.astro';
+import { specialties, locations, clinicsFor, comboPaths, plural, YEAR } from '../../lib/data';
+
+export function getStaticPaths() {
+  return locations.map((l) => ({ params: { slug: l.slug }, props: { slug: l.slug } }));
+}
+
+const { slug } = Astro.props;
+const loc = locations.find((l) => l.slug === slug)!;
+const list = clinicsFor({ location: slug });
+const combos = comboPaths().filter((c) => c.location === slug);
+
+const specNames = [...new Set(list.map((c) => specialties.find((s) => s.slug === c.specialty)!.name))];
+
+const faqs = [
+  {
+    q: `What AI-enabled clinics are in ${loc.name}?`,
+    a: list.length
+      ? `${loc.label} currently has ${list.length} ${plural(list.length, 'clinic', 'clinics')} in our directory, covering ${specNames.join(', ')}.`
+      : `We do not have any clinics listed in ${loc.label} yet. Clinics can apply for a free listing on our For Clinics page.`,
+  },
+  {
+    q: `How do I choose a clinic in ${loc.name}?`,
+    a: `Compare the technology each clinic uses, ask who performs your treatment and what their credentials are, and request a written price estimate. Free consultations make it easy to compare two or three clinics.`,
+  },
+  {
+    q: `Do clinics in ${loc.name} offer financing?`,
+    a: `Many do. Each clinic profile lists the financing options the clinic reported, such as CareCredit, Cherry and HSA/FSA acceptance. Confirm details with the clinic before booking.`,
+  },
+  {
+    q: `Are these clinics paid to be listed?`,
+    a: `Basic listings are free. Featured Partners pay for placement and are labeled as such. Payment does not change whether a clinic's technology is verified. See our editorial standards for details.`,
+  },
+];
+
+const related = [
+  {
+    heading: `Popular searches in ${loc.name}`,
+    links: combos.map((c) => {
+      const s = specialties.find((x) => x.slug === c.specialty)!;
+      return { href: `/best/${c.slug}`, label: `${s.name} in ${loc.name}` };
+    }),
+  },
+  {
+    heading: 'Other DFW locations',
+    links: locations.filter((l) => l.slug !== slug).map((l) => ({ href: `/location/${l.slug}`, label: l.name })),
+  },
+].filter((g) => g.links.length > 0);
+---
+
+<CategoryLayout
+  title={`AI-Enabled Clinics in ${loc.label} (${YEAR}) | DallasMedAI`}
+  description={`Compare AI-enabled medical, dental, aesthetic and longevity clinics in ${loc.label}. See the technology used, starting prices, financing and free consultations.`}
+  path={`/location/${slug}`}
+  eyebrow={loc.label}
+  h1={`AI-Enabled & Tech-Forward Clinics in ${loc.label}`}
+  intro={loc.intro}
+  paragraphs={[
+    `Browse the ${loc.name} clinics below to compare the machines and software they use, from AI skin analysis to robotic-assisted dental surgery and AI-assisted imaging.`,
+  ]}
+  clinics={list}
+  faqs={faqs}
+  crumbs={[
+    { name: 'Home', href: '/', path: '/' },
+    { name: loc.name, path: `/location/${slug}` },
+  ]}
+  related={related}
+/>

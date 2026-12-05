@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, specialties, locations } from '../lib/data';
+
+const basic = ['Listing in the directory', 'Clinic profile page', 'Basic contact details', 'Included in specialty and city pages'];
+const featured = [
+  'Everything in Free Basic',
+  'Priority placement above free listings',
+  '"Featured Partner" and "Verified AI Tech" badges',
+  'Full Tech & AI stack showcase',
+  'Direct booking button and followed website link',
+  'Highlighted on the homepage',
+];
+const rows: [string, boolean | string, boolean | string][] = [
+  ['Directory listing', true, true],
+  ['Clinic profile page', true, true],
+  ['Tech & AI stack badges', 'Up to 2', 'Unlimited'],
+  ['Placement in results', 'Standard', 'Top, above free'],
+  ['Homepage showcase', false, true],
+  ['"Verified AI Tech" badge', false, true],
+  ['Website link', 'nofollow', 'Sponsored link'],
+  ['Price', 'Free', `$${SITE.featuredPrice}/month`],
+];
+---
+
+<BaseLayout
+  title="List Your Clinic in the DFW AI Clinic Directory | DallasMedAI"
+  description={`Get your Dallas–Fort Worth clinic in front of patients searching for advanced procedures. Free basic listing or Featured Verified Partner for $${SITE.featuredPrice}/month.`}
+  path="/for-clinics"
+>
+  <section class="bg-gradient-to-b from-slate-50 to-white">
+    <div class="mx-auto max-w-4xl px-4 pb-12 pt-14 text-center sm:px-6">
+      <p class="text-xs font-semibold uppercase tracking-widest text-emerald-700">For clinics</p>
+      <h1 class="mt-3 text-4xl font-extrabold tracking-tight text-navy-900">Reach DFW patients searching for advanced care</h1>
+      <p class="mx-auto mt-5 max-w-2xl text-lg text-slate-600">
+        Patients use {SITE.name} to find clinics with specific technology. Show yours off, from robotic systems to AI imaging.
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-5xl px-4 sm:px-6">
+    <div class="grid gap-6 md:grid-cols-2">
+      <div class="rounded-2xl border border-slate-200 p-8">
+        <h2 class="text-xl font-bold text-navy-900">Free Basic Listing</h2>
+        <p class="mt-3 text-4xl font-extrabold text-navy-900">$0</p>
+        <ul class="mt-6 space-y-3 text-sm">
+          {basic.map((b) => <li class="flex gap-2"><span class="text-emerald-600">✓</span>{b}</li>)}
+        </ul>
+        <a href="#apply" class="mt-8 block rounded-lg border border-navy-900 px-5 py-3 text-center text-sm font-semibold text-navy-900 hover:bg-navy-900 hover:text-white">Get listed free</a>
+      </div>
+      <div class="relative rounded-2xl border-2 border-emerald-500 bg-white p-8 shadow-xl shadow-emerald-100">
+        <span class="absolute -top-3 left-8 rounded-full bg-emerald-600 px-3 py-1 text-xs font-bold text-white">Most popular</span>
+        <h2 class="text-xl font-bold text-navy-900">Featured Verified Partner</h2>
+        <p class="mt-3 text-4xl font-extrabold text-navy-900">${SITE.featuredPrice}<span class="text-base font-medium text-slate-500">/month</span></p>
+        <ul class="mt-6 space-y-3 text-sm">
+          {featured.map((b) => <li class="flex gap-2"><span class="text-emerald-600">✓</span>{b}</li>)}
+        </ul>
+        <a href="#apply" class="mt-8 block rounded-lg bg-emerald-600 px-5 py-3 text-center text-sm font-bold text-white hover:bg-emerald-700">Become a Featured Partner</a>
+      </div>
+    </div>
+
+    <div class="mt-12 overflow-x-auto rounded-2xl border border-slate-200">
+      <table class="w-full min-w-[560px] text-left text-sm">
+        <thead class="bg-slate-50 text-navy-900">
+          <tr><th class="p-4 font-semibold">Feature</th><th class="p-4 font-semibold">Free Basic</th><th class="p-4 font-semibold">Featured Partner</th></tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200">
+          {
+            rows.map(([label, a, b]) => (
+              <tr>
+                <td class="p-4 font-medium text-navy-900">{label}</td>
+                {[a, b].map((v) => (
+                  <td class="p-4">{v === true ? <span class="font-bold text-emerald-600">✓</span> : v === false ? <span class="text-slate-300">—</span> : v}</td>
+                ))}
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 text-xs text-slate-500">Verification of equipment and licenses is required for the Verified badge and is not guaranteed by payment. See <a class="underline" href="/about">our standards</a>.</p>
+  </section>
+
+  <section id="apply" class="mx-auto mt-20 max-w-2xl scroll-mt-24 px-4 sm:px-6">
+    <h2 class="text-2xl font-bold text-navy-900">Apply to be listed</h2>
+    <p class="mt-2 text-slate-600">Tell us about your clinic. We reply within two business days.</p>
+
+    <form action="https://api.web3forms.com/submit" method="POST" class="mt-6 space-y-5 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <input type="hidden" name="access_key" value={SITE.web3formsKey} />
+      <input type="hidden" name="subject" value="New clinic lead from dallasmedai.com" />
+      <input type="hidden" name="from_name" value="DallasMedAI Website" />
+      <input type="hidden" name="redirect" value={`${SITE.url}/thank-you`} />
+      <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
+
+      <label class="block text-sm font-medium text-navy-900">Clinic name
+        <input id="clinic-name" name="clinic_name" required class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5" />
+      </label>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <label class="block text-sm font-medium text-navy-900">Your name
+          <input name="name" required class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5" />
+        </label>
+        <label class="block text-sm font-medium text-navy-900">Work email
+          <input type="email" name="email" required class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5" />
+        </label>
+      </div>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <label class="block text-sm font-medium text-navy-900">Phone
+          <input type="tel" name="phone" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5" />
+        </label>
+        <label class="block text-sm font-medium text-navy-900">Website
+          <input type="url" name="website" placeholder="https://" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5" />
+        </label>
+      </div>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <label class="block text-sm font-medium text-navy-900">Specialty
+          <select name="specialty" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5">
+            {specialties.map((s) => <option>{s.name}</option>)}
+            <option>Other</option>
+          </select>
+        </label>
+        <label class="block text-sm font-medium text-navy-900">City
+          <select name="city" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5">
+            {locations.map((l) => <option>{l.name}</option>)}
+            <option>Other DFW city</option>
+          </select>
+        </label>
+      </div>
+      <label class="block text-sm font-medium text-navy-900">Plan
+        <select name="plan" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5">
+          <option>Featured Verified Partner ($299/mo)</option>
+          <option>Free Basic Listing</option>
+        </select>
+      </label>
+      <label class="block text-sm font-medium text-navy-900">Technology and equipment you use
+        <textarea name="tech" rows="3" placeholder="e.g. ARTAS robotic system, iTero 5D scanner" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5"></textarea>
+      </label>
+      <button type="submit" class="w-full rounded-lg bg-navy-900 px-5 py-3 text-sm font-bold text-white hover:bg-navy-700">Submit application</button>
+    </form>
+  </section>
+</BaseLayout>
+
+<script>
+  // "Claim this listing" links pass ?claim=Clinic+Name, so prefill the form
+  const claim = new URLSearchParams(location.search).get('claim');
+  const field = document.getElementById('clinic-name') as HTMLInputElement | null;
+  if (claim && field) field.value = claim;
+</script>

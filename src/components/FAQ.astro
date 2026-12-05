@@ -1,0 +1,28 @@
+---
+import type { FAQ } from '../lib/data';
+
+interface Props {
+  faqs: FAQ[];
+  title?: string;
+}
+const { faqs, title = 'Frequently asked questions' } = Astro.props;
+---
+
+<section class="mx-auto mt-16 max-w-3xl px-4 sm:px-6">
+  <h2 class="text-2xl font-bold text-navy-900">{title}</h2>
+  <div class="mt-6 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+    {
+      faqs.map((f) => (
+        <details class="group p-5">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-navy-900">
+            {f.q}
+            <svg class="chev h-5 w-5 shrink-0 text-slate-400 transition" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M5.3 7.3a1 1 0 011.4 0L10 10.6l3.3-3.3a1 1 0 111.4 1.4l-4 4a1 1 0 01-1.4 0l-4-4a1 1 0 010-1.4z" />
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">{f.a}</p>
+        </details>
+      ))
+    }
+  </div>
+</section>

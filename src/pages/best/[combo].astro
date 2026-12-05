@@ -1,0 +1,96 @@
+---
+import CategoryLayout from '../../layouts/CategoryLayout.astro';
+import {
+  specialties,
+  locations,
+  clinicsFor,
+  comboPaths,
+  getSpecialty,
+  getLocation,
+  plural,
+  YEAR,
+} from '../../lib/data';
+
+export function getStaticPaths() {
+  return comboPaths().map((c) => ({
+    params: { combo: c.slug },
+    props: { specialtySlug: c.specialty, locationSlug: c.location },
+  }));
+}
+
+const { specialtySlug, locationSlug } = Astro.props;
+const spec = getSpecialty(specialtySlug);
+const loc = getLocation(locationSlug);
+const list = clinicsFor({ specialty: specialtySlug, location: locationSlug });
+const n = list.length;
+const freeCount = list.filter((c) => c.freeConsult).length;
+const path = `/best/${specialtySlug}-in-${locationSlug}`;
+
+const faqs = [
+  {
+    q: `What are the best ${spec.pluralName.toLowerCase()} in ${loc.name}, TX?`,
+    a: `${loc.label} has ${n} ${plural(n, 'clinic', 'clinics')} in our directory for ${spec.name.toLowerCase()}: ${list.map((c) => c.name).join(', ')}. Compare the technology each uses and book a consultation to find the right fit.`,
+  },
+  {
+    q: `How much do ${spec.name.toLowerCase()} cost in ${loc.name}?`,
+    a: `${spec.priceRange} Starting prices reported by ${loc.name} clinics are shown on each profile.`,
+  },
+  {
+    q: `Do ${loc.name} clinics offer free consultations?`,
+    a: freeCount
+      ? `${freeCount} of the ${n} ${plural(n, 'clinic', 'clinics')} listed in ${loc.name} ${plural(freeCount, 'offers', 'offer')} a free consultation. Check each profile for details.`
+      : `None of the ${loc.name} clinics listed here currently advertise a free consultation. Call to ask about consultation fees.`,
+  },
+  {
+    q: `What technology should I look for?`,
+    a: `Look for ${spec.techToLookFor.join(', ')}. Ask each clinic how the technology is used in your treatment and who operates it.`,
+  },
+];
+
+const otherCities = comboPaths().filter((c) => c.specialty === specialtySlug && c.location !== locationSlug);
+const otherSpecs = comboPaths().filter((c) => c.location === locationSlug && c.specialty !== specialtySlug);
+
+const related = [
+  {
+    heading: `${spec.name} in other DFW cities`,
+    links: otherCities.map((c) => ({
+      href: `/best/${c.slug}`,
+      label: `${spec.name} in ${locations.find((l) => l.slug === c.location)!.name}`,
+    })),
+  },
+  {
+    heading: `More in ${loc.name}`,
+    links: otherSpecs.map((c) => ({
+      href: `/best/${c.slug}`,
+      label: `${specialties.find((s) => s.slug === c.specialty)!.name} in ${loc.name}`,
+    })),
+  },
+  {
+    heading: 'Explore',
+    links: [
+      { href: `/specialty/${specialtySlug}`, label: `All ${spec.name} in DFW` },
+      { href: `/location/${locationSlug}`, label: `All clinics in ${loc.name}` },
+    ],
+  },
+].filter((g) => g.links.length > 0);
+---
+
+<CategoryLayout
+  title={`Best ${spec.pluralName} in ${loc.name}, TX (${YEAR})`}
+  description={`Compare ${n} ${spec.pluralName.toLowerCase()} in ${loc.label}. See the technology each clinic uses, starting prices, financing and free consultation options.`}
+  path={path}
+  eyebrow={`${spec.name} · ${loc.label}`}
+  h1={`Best ${spec.pluralName} in ${loc.name}, TX`}
+  intro={`Looking for ${spec.pluralName.toLowerCase()} in ${loc.name}? ${n} ${plural(n, 'clinic', 'clinics')} in ${loc.label} ${plural(n, 'is', 'are')} listed below, each using ${spec.techShort}.`}
+  paragraphs={[loc.intro, spec.intro]}
+  bulletsHeading={`What to ask before choosing ${spec.name.toLowerCase()} in ${loc.name}`}
+  bullets={spec.whatToKnow}
+  clinics={list}
+  faqs={faqs}
+  crumbs={[
+    { name: 'Home', href: '/', path: '/' },
+    { name: spec.name, href: `/specialty/${specialtySlug}`, path: `/specialty/${specialtySlug}` },
+    { name: loc.name, path },
+  ]}
+  related={related}
+/>

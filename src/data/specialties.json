@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "ai-med-spas",
+    "name": "AI Med Spas",
+    "pluralName": "AI Med Spas",
+    "icon": "✨",
+    "h1": "AI-Powered Med Spas in Dallas–Fort Worth",
+    "metaDescription": "Compare AI-enabled med spas across Dallas–Fort Worth. See which skin-analysis and aesthetic technology each clinic uses, starting prices, financing and free consultations.",
+    "tagline": "Data-driven skin analysis and advanced aesthetic devices.",
+    "techShort": "AI skin analysis and advanced aesthetic devices",
+    "intro": "AI med spas use computerized skin analysis, such as multi-spectral imaging that maps pores, pigmentation, wrinkles and sun damage, to design treatments around measurable data instead of guesswork. Many also use energy-based devices (lasers, radiofrequency microneedling) and track results with standardized before-and-after imaging.",
+    "whatToKnow": [
+      "Ask which skin-analysis system the clinic uses and whether you receive a printed or digital report.",
+      "Confirm who performs your treatment (physician, nurse practitioner, PA or licensed aesthetician) and who supervises.",
+      "Request before-and-after photos taken with the same imaging system.",
+      "Ask how your skin images and data are stored and who can access them.",
+      "Get a written treatment plan with the number of sessions and the total cost."
+    ],
+    "priceRange": "Typical self-pay ranges: AI skin analysis consultations are often free to about $150; single energy-device or microneedling sessions commonly run about $250–$900, and multi-session series cost more. Prices vary widely by clinic.",
+    "techToLookFor": ["VISIA Skin Analysis", "3D facial imaging", "Radiofrequency microneedling"],
+    "faqs": [
+      {
+        "q": "What is an AI med spa?",
+        "a": "An AI med spa is an aesthetic clinic that uses software-assisted skin analysis and imaging to measure your skin and plan treatments, rather than relying only on a visual exam. The technology supports, but does not replace, a trained clinician's judgment."
+      },
+      {
+        "q": "Is AI skin analysis medically necessary?",
+        "a": "No. It is an assessment tool used mostly for cosmetic planning and tracking progress. If you have a changing mole or a skin condition, see a dermatologist for a medical evaluation."
+      },
+      {
+        "q": "How much do AI-guided aesthetic treatments cost in DFW?",
+        "a": "Costs depend on the treatment and the number of sessions. Many clinics offer a free or low-cost analysis, while individual device-based sessions often fall in the hundreds of dollars. Ask each clinic for a written estimate."
+      },
+      {
+        "q": "Are results guaranteed?",
+        "a": "No clinic can guarantee results. Ask what outcomes are realistic for your skin type and request examples of similar patients."
+      }
+    ]
+  },
+  {
+    "slug": "robotic-dental-implants",
+    "name": "Robotic Dental Implants",
+    "pluralName": "Robotic Dental Implant Clinics",
+    "icon": "🦷",
+    "h1": "Robotic & 3D-Guided Dental Implant Clinics in DFW",
+    "metaDescription": "Find Dallas–Fort Worth dental clinics using 3D CBCT planning, digital scanners and robotic-assisted implant surgery. Compare technology, pricing and financing.",
+    "tagline": "3D planning, digital scanning and robotic-assisted placement.",
+    "techShort": "3D CBCT planning, digital scanning and guided or robotic implant surgery",
+    "intro": "Modern implant dentistry can combine a 3D cone-beam CT (CBCT) scan, a digital intraoral scanner and computer-guided or robotic-assisted surgery. The goal is to plan the implant position on a screen first, then place it with a physical guide or robotic arm that helps the dentist follow the plan precisely.",
+    "whatToKnow": [
+      "Ask whether the clinic uses a 3D CBCT scan and digital planning for every implant case.",
+      "Ask whether surgery is freehand, uses a printed surgical guide, or uses a robotic-assisted system, and why that was recommended for you.",
+      "Confirm who places the implant (general dentist, periodontist or oral surgeon) and how many cases they have done.",
+      "Request an itemized quote covering the implant, abutment, crown, scans and any bone grafting.",
+      "Ask about warranty or follow-up policies if an implant fails."
+    ],
+    "priceRange": "Typical self-pay ranges: a single implant with crown often runs about $3,000–$6,500; full-arch treatment commonly runs about $15,000–$30,000 or more per arch. Bone grafting and sedation are often extra.",
+    "techToLookFor": ["CBCT 3D scanner", "Intraoral digital scanner (iTero or TRIOS)", "Robotic-assisted guidance such as Yomi"],
+    "faqs": [
+      {
+        "q": "What is a robotic dental implant procedure?",
+        "a": "In robotic-assisted implant surgery, the dentist plans the implant on a 3D scan, then uses a robotic arm that physically guides the drill along that plan. The dentist stays in control throughout."
+      },
+      {
+        "q": "Are robotic implants better than traditional implants?",
+        "a": "Guided and robotic approaches can improve placement accuracy in some cases, but the clinician's training and the quality of the plan matter just as much. Ask your dentist why a particular approach suits your case."
+      },
+      {
+        "q": "How much do dental implants cost in Dallas–Fort Worth?",
+        "a": "A single implant with crown typically costs several thousand dollars, and full-arch treatment costs much more. Get an itemized written quote from at least two clinics."
+      },
+      {
+        "q": "Does insurance or financing help pay for implants?",
+        "a": "Dental insurance sometimes covers part of the cost, often with annual maximums. Many clinics also offer patient financing and accept HSA/FSA funds. Ask the clinic what it accepts."
+      }
+    ]
+  },
+  {
+    "slug": "longevity-full-body-mri",
+    "name": "Longevity & Full-Body MRI",
+    "pluralName": "Longevity & Full-Body MRI Clinics",
+    "icon": "🧬",
+    "h1": "Longevity & Full-Body MRI Clinics in Dallas–Fort Worth",
+    "metaDescription": "Explore DFW longevity and preventative imaging clinics offering AI-assisted full-body MRI and biomarker testing. Compare technology, pricing and consultation options.",
+    "tagline": "Preventative imaging and biomarker testing, reviewed by physicians.",
+    "techShort": "AI-assisted whole-body MRI and advanced biomarker testing",
+    "intro": "Longevity and preventative health clinics offer self-pay screening programs that can include whole-body MRI, often with AI-assisted image analysis, along with blood biomarker panels and physician consultations. Major radiology groups have noted that evidence for routine whole-body MRI screening in people without symptoms is still limited, so talk with your own physician about whether it fits your health history.",
+    "whatToKnow": [
+      "Ask who reads the scan: a board-certified radiologist, and what role any AI software plays.",
+      "Ask what happens if the scan finds something unexpected, including follow-up costs and who coordinates care.",
+      "Confirm what is and is not included: scan, radiologist report, physician visit, labs and a written summary.",
+      "Ask about the false-positive rate and how the clinic helps you avoid unnecessary follow-up tests.",
+      "Check whether the clinic will share images and reports with your primary care doctor."
+    ],
+    "priceRange": "Typical self-pay ranges: preventative whole-body MRI programs often run about $1,000–$2,800 depending on scan length and add-ons. Insurance generally does not cover screening scans without symptoms.",
+    "techToLookFor": ["3T MRI scanner", "AI-assisted image analysis", "Board-certified radiologist review"],
+    "faqs": [
+      {
+        "q": "What is a full-body preventative MRI?",
+        "a": "It is a self-pay MRI that images much of the body in one visit, aiming to spot abnormalities before symptoms appear. It does not detect every condition, and findings can require follow-up testing."
+      },
+      {
+        "q": "Does insurance cover a full-body MRI?",
+        "a": "Usually not for screening in people without symptoms. Many clinics accept HSA/FSA payments and offer patient financing. Confirm with the clinic and your plan."
+      },
+      {
+        "q": "How long does a full-body MRI take?",
+        "a": "Appointments commonly last about one to two hours depending on the protocol. The clinic should tell you exactly what to expect when you book."
+      },
+      {
+        "q": "Is whole-body MRI screening right for everyone?",
+        "a": "Not necessarily. Professional groups say the evidence for screening people without symptoms is limited, so discuss the benefits and risks with your physician first."
+      }
+    ]
+  },
+  {
+    "slug": "robotic-hair-restoration",
+    "name": "Robotic Hair Restoration",
+    "pluralName": "Robotic Hair Restoration Clinics",
+    "icon": "💇",
+    "h1": "Robotic Hair Restoration Clinics in Dallas–Fort Worth",
+    "metaDescription": "Compare DFW clinics offering robotic FUE hair transplants and AI-assisted scalp analysis. See the technology used, starting prices, financing and free consultations.",
+    "tagline": "Robotic FUE systems and AI-assisted scalp analysis.",
+    "techShort": "robotic FUE hair transplant systems and digital scalp analysis",
+    "intro": "Robotic hair restoration uses image-guided systems to help identify and harvest healthy follicular units (FUE) from the donor area of the scalp. A physician still designs the hairline and oversees implantation. Clinics may also use digital scalp analysis to measure density and track progress over time.",
+    "whatToKnow": [
+      "Ask who designs the hairline and who performs the implantation, and what the physician's role is.",
+      "Request before-and-after photos from patients with similar hair type and pattern of loss.",
+      "Ask how many grafts your plan needs and whether pricing is per graft or per session.",
+      "Ask about non-surgical options, such as medication, if surgery is not the best fit.",
+      "Confirm what follow-up visits are included and what recovery looks like."
+    ],
+    "priceRange": "Typical self-pay ranges: hair transplants often run about $4,000–$15,000 depending on the number of grafts and the technique. Pricing may be per graft or a flat session fee.",
+    "techToLookFor": ["ARTAS robotic system", "Digital scalp analysis", "Physician-designed hairline planning"],
+    "faqs": [
+      {
+        "q": "What is robotic hair restoration?",
+        "a": "It is a hair transplant approach in which an image-guided robotic system assists with harvesting follicular units, while a physician plans the procedure and oversees implantation."
+      },
+      {
+        "q": "How much does a hair transplant cost in DFW?",
+        "a": "Costs depend on the number of grafts and the technique. Many clinics quote a price range after an in-person evaluation. Ask for a written estimate."
+      },
+      {
+        "q": "Is hair restoration surgery permanent?",
+        "a": "Transplanted hairs are usually taken from areas resistant to hair loss, but existing hair can continue to thin. Ask your physician about a long-term plan."
+      },
+      {
+        "q": "Can I finance a hair transplant?",
+        "a": "Many clinics offer patient financing such as CareCredit or Cherry, and some accept HSA/FSA payments. Confirm with the clinic."
+      }
+    ]
+  }
+]

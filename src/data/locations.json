@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "dallas",
+    "name": "Dallas",
+    "label": "Dallas, TX",
+    "intro": "Dallas has the region's largest concentration of hospitals, academic medical centers and specialty clinics, with major hubs near Downtown, the Southwestern Medical District and the Preston corridor."
+  },
+  {
+    "slug": "plano",
+    "name": "Plano",
+    "label": "Plano, TX",
+    "intro": "Plano, in Collin County north of Dallas, is known for a dense cluster of dental and specialty practices along the Dallas North Tollway and the Legacy and Preston Road corridors."
+  },
+  {
+    "slug": "frisco",
+    "name": "Frisco",
+    "label": "Frisco, TX",
+    "intro": "Frisco is one of the fastest-growing cities in Texas, with newer medical and aesthetic clinics clustered around the Dallas North Tollway, The Star and Stonebriar Centre areas."
+  },
+  {
+    "slug": "fort-worth",
+    "name": "Fort Worth",
+    "label": "Fort Worth, TX",
+    "intro": "Fort Worth anchors the western side of the metroplex, with established medical districts near Near Southside and the Cultural District and a growing number of specialty and cosmetic practices."
+  },
+  {
+    "slug": "southlake",
+    "name": "Southlake",
+    "label": "Southlake, TX",
+    "intro": "Southlake, in Tarrant County between Dallas and Fort Worth, is home to boutique aesthetic and wellness practices, many near Southlake Town Square."
+  },
+  {
+    "slug": "mckinney",
+    "name": "McKinney",
+    "label": "McKinney, TX",
+    "intro": "McKinney, the Collin County seat, combines a historic downtown with fast-growing neighborhoods such as Craig Ranch, and a rising number of dental and specialty clinics."
+  },
+  {
+    "slug": "irving",
+    "name": "Irving",
+    "label": "Irving, TX",
+    "intro": "Irving sits between Dallas and Fort Worth and is best known for the Las Colinas business district, which makes it convenient for professionals looking for preventative health and diagnostic services."
+  },
+  {
+    "slug": "uptown-dallas",
+    "name": "Uptown Dallas",
+    "label": "Uptown Dallas, TX",
+    "intro": "Uptown is a walkable neighborhood just north of Downtown Dallas, around McKinney Avenue and Turtle Creek, with a concentration of boutique aesthetic and wellness clinics."
+  }
+]

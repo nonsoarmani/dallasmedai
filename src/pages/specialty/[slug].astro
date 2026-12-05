@@ -1,0 +1,46 @@
+---
+import CategoryLayout from '../../layouts/CategoryLayout.astro';
+import { specialties, locations, clinicsFor, comboPaths, YEAR } from '../../lib/data';
+
+export function getStaticPaths() {
+  return specialties.map((s) => ({ params: { slug: s.slug }, props: { slug: s.slug } }));
+}
+
+const { slug } = Astro.props;
+const spec = specialties.find((s) => s.slug === slug)!;
+const list = clinicsFor({ specialty: slug });
+const combos = comboPaths().filter((c) => c.specialty === slug);
+
+const related = [
+  {
+    heading: `${spec.name} by city`,
+    links: combos.map((c) => {
+      const l = locations.find((x) => x.slug === c.location)!;
+      return { href: `/best/${c.slug}`, label: `${spec.name} in ${l.name}` };
+    }),
+  },
+  {
+    heading: 'Other specialties',
+    links: specialties.filter((s) => s.slug !== slug).map((s) => ({ href: `/specialty/${s.slug}`, label: s.name })),
+  },
+].filter((g) => g.links.length > 0);
+---
+
+<CategoryLayout
+  title={`Best ${spec.pluralName} in Dallas–Fort Worth (${YEAR})`}
+  description={spec.metaDescription}
+  path={`/specialty/${slug}`}
+  eyebrow={spec.name}
+  h1={spec.h1}
+  intro={spec.intro}
+  paragraphs={[spec.priceRange]}
+  bulletsHeading={`What to ask before choosing a clinic`}
+  bullets={spec.whatToKnow}
+  clinics={list}
+  faqs={spec.faqs}
+  crumbs={[
+    { name: 'Home', href: '/', path: '/' },
+    { name: spec.name, path: `/specialty/${slug}` },
+  ]}
+  related={related}
+/>

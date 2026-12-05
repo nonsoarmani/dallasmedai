@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../lib/data';
+
+const steps = [
+  ['1. Technology confirmation', 'We ask each clinic to list the specific machines and software it uses and to confirm them in writing. Where possible we check manufacturer or clinic materials.'],
+  ['2. License review', 'We check that the practitioners named by the clinic hold active Texas licenses through the relevant state licensing board.'],
+  ['3. Plain-language descriptions', 'Technology descriptions are written to explain what a tool does, without promising outcomes.'],
+  ['4. Ongoing updates', 'Clinics can request changes at any time, and we re-review listings periodically.'],
+];
+---
+
+<BaseLayout
+  title="About & Editorial Verification Standards | DallasMedAI"
+  description="How DallasMedAI vets Dallas–Fort Worth clinics for real medical technology, how paid listings work, and how we keep our directory trustworthy."
+  path="/about"
+>
+  <div class="mx-auto max-w-3xl px-4 pb-8 pt-14 sm:px-6">
+    <p class="text-xs font-semibold uppercase tracking-widest text-emerald-700">About</p>
+    <h1 class="mt-3 text-4xl font-extrabold tracking-tight text-navy-900">Editorial &amp; verification standards</h1>
+    <p class="mt-5 text-lg leading-relaxed text-slate-600">
+      {SITE.name} helps Dallas–Fort Worth patients find clinics that use advanced medical technology. Because health
+      decisions matter, we explain exactly how listings are created and what our badges mean.
+    </p>
+
+    <h2 class="mt-12 text-2xl font-bold text-navy-900">How we verify clinics</h2>
+    <div class="mt-5 space-y-4">
+      {steps.map(([t, d]) => (
+        <div class="rounded-xl border border-slate-200 p-5">
+          <p class="font-semibold text-navy-900">{t}</p>
+          <p class="mt-1 text-sm leading-relaxed text-slate-600">{d}</p>
+        </div>
+      ))}
+    </div>
+
+    <h2 class="mt-12 text-2xl font-bold text-navy-900">What "Verified AI Tech" means</h2>
+    <p class="mt-3 leading-relaxed text-slate-600">
+      It means the clinic has confirmed the technology listed on its profile. It is not a rating of clinical quality,
+      safety or outcomes, and it is not a medical endorsement.
+    </p>
+
+    <h2 class="mt-12 text-2xl font-bold text-navy-900">Paid listings and independence</h2>
+    <p class="mt-3 leading-relaxed text-slate-600">
+      Clinics can pay to become Featured Partners (${SITE.featuredPrice}/month). Featured Partners are labeled and appear
+      first. Payment does not change our verification process, and we may remove a clinic that fails it.
+    </p>
+
+    <h2 class="mt-12 text-2xl font-bold text-navy-900">Medical information</h2>
+    <p class="mt-3 leading-relaxed text-slate-600">
+      Content on this site is general information, not medical advice. Prices are clinic-reported estimates. Talk to a
+      licensed healthcare professional about your own situation.
+    </p>
+
+    <h2 class="mt-12 text-2xl font-bold text-navy-900">Corrections</h2>
+    <p class="mt-3 leading-relaxed text-slate-600">
+      Spot something wrong? Email <a class="underline" href={`mailto:${SITE.email}`}>{SITE.email}</a> and we will review it
+      promptly.
+    </p>
+  </div>
+</BaseLayout>
